@@ -2,7 +2,7 @@
 
 ## 1. Download
 
-From the [latest release](https://github.com/pawelcel/EasyPDM-SolidWorks/releases) download three files:
+From the [latest release](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/releases) download three files:
 
 - `EasyPDM_SolidWorks_Addin_vX.Y.Z.zip`: the add-in, `install.cmd`, `uninstall.cmd`
 - `EasyPDMUpload.swp` and `EasyPDMDownload.swp`: the EasyPDM macros, which the add-in runs
@@ -57,7 +57,7 @@ Run `uninstall.cmd` as administrator, then delete the folder.
 
 The two macros work on their own too: **Tools → Macro → Run**, or on toolbar buttons of your
 own (Tools → Customize → Commands → Macro). Which procedure goes on which button:
-[the README](https://github.com/pawelcel/EasyPDM-SolidWorks#an-easypdm-toolbar). The
+[the README](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon#an-easypdm-toolbar). The
 document panel, Lock and the outdated-component check come only with the add-in.
 
 ## When something does not work

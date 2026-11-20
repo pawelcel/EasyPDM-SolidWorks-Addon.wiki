@@ -8,7 +8,7 @@ references and a title block filled in from EasyPDM, the same as in FreeCAD.
 ## Setting it up, once
 
 1. Download the sheet formats (`.slddrt`) and drawing templates (`.drwdot`) of the sizes you use
-   from [`templates/`](https://github.com/pawelcel/EasyPDM-SolidWorks/tree/main/templates).
+   from [`templates/`](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/tree/main/templates).
 2. Put them in one folder and add it under **Tools → Options → System Options → File
    Locations**, both to **Sheet Formats** and to **Document Templates**.
 3. Start new drawings from `EasyPDM_A3_Landscape.drwdot` (or A2, A1).

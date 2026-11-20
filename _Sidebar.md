@@ -9,7 +9,7 @@
 
 **Elsewhere**
 
-- [Source & issues](https://github.com/pawelcel/EasyPDM-SolidWorks)
-- [Releases](https://github.com/pawelcel/EasyPDM-SolidWorks/releases)
-- [Changelog](https://github.com/pawelcel/EasyPDM-SolidWorks/blob/main/CHANGELOG.md)
+- [Source & issues](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon)
+- [Releases](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/releases)
+- [Changelog](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/blob/main/CHANGELOG.md)
 - [EasyPDM wiki](https://github.com/pawelcel/EasyPDM/wiki)

@@ -2,15 +2,15 @@
 
 ## 1. Download
 
-From the [latest release](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/releases) download three files:
-
-- `EasyPDM_SolidWorks_Addin_vX.Y.Z.zip`: the add-in, `install.cmd`, `uninstall.cmd`
-- `EasyPDMUpload.swp` and `EasyPDMDownload.swp`: the EasyPDM macros, which the add-in runs
+From the [latest release](https://github.com/pawelcel/EasyPDM-SolidWorks-Addon/releases) download
+`EasyPDM_SolidWorks_Addin_vX.Y.Z.zip`. It holds everything: the add-in, `install.cmd`,
+`uninstall.cmd` and the EasyPDM macros the add-in runs (`EasyPDMUpload.swp`,
+`EasyPDMDownload.swp`). (Up to 0.9.0 the two `.swp` files were separate downloads.)
 
 ## 2. Unpack into a folder that stays
 
 Unpack the zip into a folder you will not move or delete, for example `C:\EasyPDM\SolidWorks`.
-SOLIDWORKS loads the add-in from there. Put both `.swp` files **into the same folder**.
+SOLIDWORKS loads the add-in from there, and the macros must stay next to it.
 
 ```
 C:\EasyPDM\SolidWorks\
@@ -44,8 +44,7 @@ Then [sign in](Signing-in).
 
 ## Updating
 
-Close SOLIDWORKS, unpack the new release into **the same folder** over the old files (the
-`.swp` files too), and run `install.cmd` as administrator again. If the EasyPDM tab still
+Close SOLIDWORKS, unpack the new zip into **the same folder** over the old files, and run `install.cmd` as administrator again. If the EasyPDM tab still
 shows the old buttons, right-click it, remove it, and restart SOLIDWORKS: the add-in creates
 it anew.
 

@@ -24,6 +24,22 @@ FeatureManager tree; do not rename them).
 
 ![The title block filled in from EasyPDM](images/solidworks-sheet-title-block.png)
 
+## Parts list and balloons on assembly drawings
+
+On the first sheet of an **assembly's** drawing, Upload also builds a **parts list** above the
+processes table: number, drawing number, manufacturer / standard, order number and quantity
+of each direct component. The number is the component's position in the assembly's structure
+in EasyPDM, and every **balloon** on the drawing gets the number of the component it points
+at. Change the order in EasyPDM and upload the drawing again: the list and the balloons
+follow. A list too long for the space above the processes table continues in a column to
+its left. Needs EasyPDM 0.9.4 or later.
+
+![An assembly drawing: the parts list above the title block, balloons numbered from it](images/drawing-parts-list.png)
+
+The balloons stay SOLIDWORKS balloons with their place, leader and look; only their text is
+set (as **Balloon text: Text** in their properties). A balloon on something that is not on
+the list keeps its text. The list is the feature *EasyPDM parts list*; do not rename it.
+
 **Drawn by** and **approved by** are written into the PDF in EasyPDM when the item is sent for
 review and released; the `.SLDDRW` keeps them empty.
 

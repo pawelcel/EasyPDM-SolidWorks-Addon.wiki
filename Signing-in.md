@@ -5,7 +5,8 @@ Click **Log in/out** on the EasyPDM tab (or **Log in** in the document panel).
 1. SOLIDWORKS asks for the **server address**, for example `http://server:5000`. It is
    remembered for next time.
 2. EasyPDM opens in your browser with a **code**. Sign in there if you are not signed in yet,
-   check that the code is the one SOLIDWORKS shows, and click **Allow**.
+   check that the code is the one SOLIDWORKS shows, and click **Allow**. EasyPDM also shows the
+   address of the computer that asked, in red when it is not the one you approve it on.
 3. Click **OK** in SOLIDWORKS. It confirms who you are signed in as.
 
 ![EasyPDM in the browser asking to allow a CAD program, with the code it shows](images/device-login.png)

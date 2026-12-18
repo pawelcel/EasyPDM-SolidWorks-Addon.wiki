@@ -54,3 +54,10 @@ When any row has ⚠, Upload refuses: see [Upload and Download](Upload-and-Downl
 A file is recognised by the version stamp the Upload macro writes into it
 (`EasyPDM_ContentVersion` custom property), which stays when SOLIDWORKS saves the file again
 unchanged; files uploaded by older macros are recognised by their content.
+
+## Report a problem
+
+**Report**, here and on the EasyPDM tab, opens the document's item in the browser with EasyPDM's report
+form on it: say what is wrong and add a photo or a file. What happens next is in
+[Report a problem](https://github.com/pawelcel/EasyPDM/wiki/Using-EasyPDM#report-a-problem) on the
+EasyPDM wiki. Needs EasyPDM 26.12.18.

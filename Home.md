@@ -11,7 +11,7 @@ Everything EasyPDM adds sits in three places:
 
 | Where | What is there |
 |---|---|
-| **EasyPDM tab** (CommandManager, for parts, assemblies and drawings) | Upload, Download, Folder, Lock, Log in/out |
+| **EasyPDM tab** (CommandManager, for parts, assemblies and drawings) | Upload, Download, Folder, Lock, Report, Log in/out |
 | **Tools → EasyPDM** menu | the same commands, and Panel |
 | **EasyPDM document panel** (a tab of the Task Pane, on the right) | the active document's item, its buttons, and for an assembly the state of every component |
 

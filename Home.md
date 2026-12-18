@@ -5,13 +5,13 @@ An **EasyPDM add-in** for SOLIDWORKS: send the document you work on to an
 lock the item you are changing, and see at a glance which item you have open and whether the
 components of your assembly are the newest files.
 
-![The EasyPDM tab in SOLIDWORKS: Upload, Download, Lock and Log in/out](images/ribbon.png)
+![The EasyPDM tab in SOLIDWORKS: Upload, Download, Folder, Lock and Log in/out](images/ribbon.png)
 
 Everything EasyPDM adds sits in three places:
 
 | Where | What is there |
 |---|---|
-| **EasyPDM tab** (CommandManager, for parts, assemblies and drawings) | Upload, Download, Lock, Log in/out |
+| **EasyPDM tab** (CommandManager, for parts, assemblies and drawings) | Upload, Download, Folder, Lock, Log in/out |
 | **Tools → EasyPDM** menu | the same commands, and Panel |
 | **EasyPDM document panel** (a tab of the Task Pane, on the right) | the active document's item, its buttons, and for an assembly the state of every component |
 

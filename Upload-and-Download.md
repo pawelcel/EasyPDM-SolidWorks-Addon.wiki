@@ -29,11 +29,21 @@ file and when. Sending would overwrite their work with an assembly built on the 
 Click **Download**, fetch the newest files, and upload again. The [document panel](Document-panel#components-of-an-assembly)
 marks the same components with ⚠ before you even click.
 
+## The folder
+
+Downloaded files, and the copies Upload saves under their EasyPDM names, go to one folder. Pick
+it once with **Folder** on the EasyPDM tab; Upload and Download then use it without asking. They
+ask only while no folder is set — the first run, or a macro used without the add-in — and the
+answer is kept as the folder from then on. A whole drive (`D:\`) is fine.
+
+![The EasyPDM tab with the Folder button, in SOLIDWORKS](images/solidworks-folder.png)
+
 ## Download
 
 Click **Download**. EasyPDM opens in the browser with a search: pick the item. SOLIDWORKS then
-asks for the folder (it suggests the last one) and fetches the file, for an assembly together
-with **all of its components**, into that folder, and opens it.
+fetches the file, for an assembly together with **all of its components**, into
+[the folder](#the-folder), and opens it. Only the file's own name is used, so a file can never
+land outside that folder.
 
 - A file already there under the same name and size is not downloaded again.
 - When you have an older revision of an item and EasyPDM has a newer one, Download asks
